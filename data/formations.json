@@ -1,0 +1,32 @@
+{
+  "formations": [
+    {
+      "id": "francais",
+      "nom": "Français",
+      "type": "langue",
+      "niveaux": 3,
+      "duree_par_niveau_mois": 2,
+      "prix_par_niveau_ar": 140000
+    },
+    {
+      "id": "anglais",
+      "nom": "Anglais",
+      "type": "langue",
+      "niveaux": 3,
+      "duree_par_niveau_mois": 2,
+      "prix_par_niveau_ar": 140000
+    },
+    {
+      "id": "informatique",
+      "nom": "Informatique",
+      "type": "informatique",
+      "niveaux": 3,
+      "duree_par_niveau_mois": 2,
+      "prix_par_niveau_ar": 100000
+    }
+  ],
+  "avantages": [
+    "Visites d'entreprise",
+    "Stages"
+  ]
+}
