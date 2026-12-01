@@ -32,6 +32,10 @@ header {
   color: var(--blach);
   text-align: center;
 }
+header p{
+  font-size: clamp(1.2rem,3.5vw,1.8rem);
+  color: steelblue;
+}
 
 header img {
   max-width: 100%;
@@ -51,6 +55,7 @@ nav a {
   color: var(--blach);
   padding: 0.5rem;
   border-bottom: 2px solid transparent;
+  font-size: clamp(1rem,2.5vw,1.2rem);
 }
 
 nav a:hover {
@@ -73,15 +78,18 @@ main {
 
 h1 {
   color: var(--vert);
+  font-size: clamp(1.8rem,5vw,2.2rem);
 }
 
 .bouton {
   display: inline-block;
   background: var(--rouge);
   color: var(--blach);
+  margin-top: 0.5rem;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
   font-weight: bold;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
 }
 
 .bouton:hover {
@@ -102,17 +110,20 @@ footer {
   display: grid;
   gap: 1.5rem;
   margin: 1.5rem 0;
+  
 }
 
 .carte {
   border: 2px solid var(--vert);
   border-radius: 0.5rem;
   padding: 1.25rem;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
 }
 
 .carte h2 {
   color: var(--vert);
   margin-bottom: 0.5rem;
+  text-decoration: underline;
 }
 
 .carte p {
@@ -142,10 +153,14 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-@media (min-width: 768px){
+@media (min-width:1045px){
   header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+  }
+  nav a{
+    padding: 12px 15px;
   }
 }
 /* Page Inscription */
