@@ -31,6 +31,12 @@
         <section class="bloc">
             <h2>Préinscription</h2>
             <form class="formulaire" action="https://formspree.io/f/xjywqdal" method="POST">
+                <input type="hidden" name="_subject" value="Nouvelle préinscription (site 3Cs)">
+                <div class="piege" aria-hidden="true">
+                    <label for="pre-piege">Ne pas remplir ce champ</label>
+                    <input type="text" id="pre-piege" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+
                 <label for="pre-nom">Nom</label>
                 <input type="text" id="pre-nom" name="nom" autocomplete="family-name" required>
 
@@ -65,6 +71,12 @@
         <section class="bloc">
             <h2>Demande d'information</h2>
             <form class="formulaire" action="https://formspree.io/f/xjywqdal" method="POST">
+                <input type="hidden" name="_subject" value="Nouvelle demande d'information (site 3Cs)">
+                <div class="piege" aria-hidden="true">
+                    <label for="info-piege">Ne pas remplir ce champ</label>
+                    <input type="text" id="info-piege" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+
                 <label for="info-nom">Nom</label>
                 <input type="text" id="info-nom" name="nom" autocomplete="name" required>
 

@@ -209,3 +209,18 @@ footer {
 .statut.succes {
   color: var(--vert);
 }
+
+/* Pages À propos et Contact */
+.a-confirmer {
+  color: var(--rouge);
+  font-weight: bold;
+}
+
+.liste-info {
+  margin: 0.5rem 0 1rem 1.25rem;
+}
+
+.liste-info li {
+  list-style: disc;
+  margin-bottom: 0.25rem;
+}
