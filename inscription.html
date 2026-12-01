@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S'inscrire | Clever Calm Course (3Cs) à Toamasina</title>
+    <meta name="description" content="Préinscription ou demande d'information pour les formations en français, anglais et informatique à Toamasina.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/logo-3cs.jpg" alt="Logo de Clever Calm Course (3Cs)" width="80" height="80"></a>
+        <p>Practice Makes Progress</p>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="formations.html">Formations</a>
+            <a href="inscription.html">S'inscrire</a>
+            <a href="a-propos.html">&Agrave; propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>S'inscrire</h1>
+
+        <section class="bloc">
+            <h2>Conditions et pièces à fournir</h2>
+            <p>Les conditions d'inscription et les pièces à fournir vous seront précisées par le centre lors de votre prise de contact.</p>
+            <p>Ne nous envoyez jamais de pièce d'identité, de mot de passe ou de paiement par ce site. Les documents se remettent directement au centre.</p>
+        </section>
+
+        <section class="bloc">
+            <h2>Préinscription</h2>
+            <form class="formulaire" data-nom="preinscription">
+                <label for="pre-nom">Nom</label>
+                <input type="text" id="pre-nom" name="nom" autocomplete="family-name" required>
+
+                <label for="pre-prenom">Prénom</label>
+                <input type="text" id="pre-prenom" name="prenom" autocomplete="given-name" required>
+
+                <label for="pre-tel">Téléphone</label>
+                <input type="tel" id="pre-tel" name="telephone" autocomplete="tel" required>
+
+                <label for="pre-formation">Formation souhaitée</label>
+                <select id="pre-formation" name="formation" required>
+                    <option value="">Choisir...</option>
+                    <option value="francais">Français</option>
+                    <option value="anglais">Anglais</option>
+                    <option value="informatique">Informatique</option>
+                </select>
+
+                <label for="pre-niveau">Niveau</label>
+                <select id="pre-niveau" name="niveau" required>
+                    <option value="">Choisir...</option>
+                    <option value="1">Niveau 1</option>
+                    <option value="2">Niveau 2</option>
+                    <option value="3">Niveau 3</option>
+                </select>
+
+                <button type="submit" class="bouton">Envoyer ma préinscription</button>
+                <p class="note">Vos informations servent uniquement à vous répondre et à traiter votre préinscription. Elles ne sont ni vendues ni partagées.</p>
+                <p class="statut" role="status"></p>
+            </form>
+        </section>
+
+        <section class="bloc">
+            <h2>Demande d'information</h2>
+            <form class="formulaire" data-nom="information">
+                <label for="info-nom">Nom</label>
+                <input type="text" id="info-nom" name="nom" autocomplete="name" required>
+
+                <label for="info-tel">Téléphone</label>
+                <input type="tel" id="info-tel" name="telephone" autocomplete="tel" required>
+
+                <label for="info-message">Votre question</label>
+                <textarea id="info-message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="bouton">Envoyer ma question</button>
+                <p class="note">Vos informations servent uniquement à vous répondre. Elles ne sont ni vendues ni partagées.</p>
+                <p class="statut" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Clever Calm Course (3Cs), Madagascar</p>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/inscription.js"></script>
+</body>
+</html>
