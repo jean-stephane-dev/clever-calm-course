@@ -25,12 +25,19 @@
 
         <section class="bloc">
             <h2>Conditions et pièces à fournir</h2>
-            <p>Les conditions d'inscription et les pièces à fournir vous seront précisées par le centre lors de votre prise de contact.</p>
-            <p>Ne nous envoyez jamais de pièce d'identité, de mot de passe ou de paiement par ce site. Les documents se remettent directement au centre.</p>
+            <ul class="liste-info">
+                <li>Avoir 6 ans ou plus.</li>
+                <li>Fournir 1 photo.</li>
+                <li>Choisir un horaire : matin (8h à 10h), midi (12h à 14h) ou soir (18h à 20h).</li>
+                <li>Il est possible de s'inscrire à deux langues.</li>
+                <li>Une nouvelle session s'ouvre tous les 2 mois.</li>
+            </ul>
+            <p>La photo se remet directement au centre. Ne nous envoyez jamais de pièce d'identité, de mot de passe ou de paiement par ce site.</p>
         </section>
 
         <section class="bloc">
             <h2>Préinscription</h2>
+            <p>La préinscription sert à réserver votre place.</p>
             <form class="formulaire" action="https://formspree.io/f/xjywqdal" method="POST">
                 <input type="hidden" name="_subject" value="Nouvelle préinscription (site 3Cs)">
                 <div class="piege" aria-hidden="true">
@@ -63,6 +70,14 @@
                     <option value="3">Niveau 3</option>
                 </select>
 
+                <label for="pre-horaire">Horaire souhaité</label>
+                <select id="pre-horaire" name="horaire" required>
+                    <option value="">Choisir...</option>
+                    <option value="matin">Matin (8h à 10h)</option>
+                    <option value="midi">Midi (12h à 14h)</option>
+                    <option value="soir">Soir (18h à 20h)</option>
+                </select>
+
                 <button type="submit" class="bouton">Envoyer ma préinscription</button>
                 <p class="note">Vos informations servent uniquement à vous répondre et à traiter votre préinscription. Elles ne sont ni vendues ni partagées.</p>
                 <p class="statut" role="status"></p>
@@ -71,6 +86,7 @@
 
         <section class="bloc">
             <h2>Demande d'information</h2>
+            <p>Posez-nous une question, nous vous répondrons.</p>
             <form class="formulaire" action="https://formspree.io/f/xjywqdal" method="POST">
                 <input type="hidden" name="_subject" value="Nouvelle demande d'information (site 3Cs)">
                 <div class="piege" aria-hidden="true">
