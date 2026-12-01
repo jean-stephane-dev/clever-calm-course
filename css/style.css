@@ -142,7 +142,12 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-
+@media (min-width: 768px){
+  header{
+    display: flex;
+    justify-content: space-between;
+  }
+}
 /* Page Inscription */
 .bloc {
   margin: 2rem 0;
