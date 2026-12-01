@@ -142,3 +142,58 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Page Inscription */
+.bloc {
+  margin: 2rem 0;
+}
+
+.bloc h2 {
+  color: var(--vert);
+  margin-bottom: 0.5rem;
+}
+
+.formulaire {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 30rem;
+  margin-top: 1rem;
+}
+
+.formulaire label {
+  font-weight: bold;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+  font: inherit;
+  padding: 0.6rem;
+  border: 2px solid var(--noir);
+  border-radius: 0.5rem;
+  width: 100%;
+}
+
+.formulaire input:focus-visible,
+.formulaire select:focus-visible,
+.formulaire textarea:focus-visible {
+  outline: 3px solid var(--rouge);
+  outline-offset: 2px;
+}
+
+.formulaire .bouton {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.note {
+  font-size: 0.9rem;
+}
+
+.statut {
+  font-weight: bold;
+  color: var(--rouge);
+}
