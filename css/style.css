@@ -1,69 +1,86 @@
-:root{
-    --rouge : #d62828;
-    --blach : #ffffff;
-    --vert: #14532d;
-    --noir:#111111;
+:root {
+  --rouge: #d62828;
+  --blach: #ffffff;
+  --vert: #14532d;
+  --noir: #111111;
 }
-*{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    text-decoration: none;
-    list-style: none;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
 }
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: var(--noir);
-    background: var(--blach);
+
+/* Structure générale : le pied de page reste en bas de l'écran */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--noir);
+  background: var(--blach);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
-header{
-    padding: 1rem;
-    background: var(--noir);
-    color: var(--blach);
-    text-align: center;
+
+/* En-tête */
+header {
+  padding: 1rem;
+  background: var(--noir);
+  color: var(--blach);
+  text-align: center;
 }
-header img{
-    max-width: 100%;
-    height: auto;
-    border-radius: 50%;
+
+header img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
 }
-nav{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem 1rem;
   margin-top: 0.5rem;
 }
-nav a{
-    color: var(--blach);
-    padding: 0.5rem;
-    border-bottom: 2px solid transparent;
+
+nav a {
+  color: var(--blach);
+  padding: 0.5rem;
+  border-bottom: 2px solid transparent;
 }
-nav a:hover{
-    border-bottom-color:var(--rouge) ;
+
+nav a:hover {
+  border-bottom-color: var(--rouge);
 }
+
 a:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
+
+/* Contenu principal */
 main {
+  flex: 1 0 auto;
+  width: 100%;
   max-width: 60rem;
-  margin: 0 auto;
+  margin: 25px auto 0;
   padding: 2rem 1rem;
-  margin-top: 25px;
 }
 
 h1 {
   color: var(--vert);
 }
+
 .bouton {
   display: inline-block;
   background: var(--rouge);
   color: var(--blach);
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
-  text-decoration: none;
   font-weight: bold;
 }
 
@@ -71,10 +88,57 @@ h1 {
   background: var(--vert);
 }
 
+/* Pied de page */
 footer {
+  flex-shrink: 0;
   background: var(--vert);
   color: var(--blach);
   text-align: center;
   padding: 1rem;
-  
+}
+
+/* Page Formations */
+.grille {
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.carte {
+  border: 2px solid var(--vert);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+
+.carte h2 {
+  color: var(--vert);
+  margin-bottom: 0.5rem;
+}
+
+.carte p {
+  margin-bottom: 0.25rem;
+}
+
+.carte .prix {
+  font-weight: bold;
+  color: var(--rouge);
+}
+
+.avantages {
+  margin: 2rem 0;
+}
+
+.avantages h2 {
+  color: var(--vert);
+}
+
+.avantages li {
+  margin-left: 1.25rem;
+  list-style: disc;
+}
+
+@media (min-width: 48rem) {
+  .grille {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
